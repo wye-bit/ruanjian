@@ -1,0 +1,8 @@
+public class Demo {
+    // 演示用源文件：包含转义双引号、转义反斜杠与中文
+    private static final String GREETING = "\"Hello World!\"";
+    private static final String PATH     = "C:\\temp\\data.txt";
+    private static final String CHINESE  = "他说：\"你好，世界\"";
+    private static final String MIXED    = "tab\\t and quote\"end";
+}
+（内容由AI生成，仅供参考）
